@@ -85,8 +85,8 @@
 #define lidSwitch    ConnectorIO2   // Magnetic lid switch
 
 // ---------------- Motor parameters (same as R4 version) ----------------
-const int   STEPS_PER_REV = 400;    // Must match ClearPath Input Resolution in MSP
-const int   MAX_RPM       = 3000;   // Top speed
+const int   STEPS_PER_REV = 400;   // Must match ClearPath Input Resolution in MSP
+const int   MAX_RPM       = 100;   // Top speed
 const float MIN_RPM       = 5.0;    // Below this the motor is simply stopped (same as R4)
 
 // ---------------- Timing (same as R4 version) ----------------
